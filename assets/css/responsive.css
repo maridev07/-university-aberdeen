@@ -1,0 +1,41 @@
+/* Mobile-first: everything below adds layout at wider screens */
+@media (min-width:600px){
+  .container{padding:0 1.5rem}
+  .form-card{padding:2rem 1.75rem}
+  .form-grid{grid-template-columns:1fr 1fr}
+  .grid--2{grid-template-columns:1fr 1fr}
+}
+@media (min-width:768px){
+  .nav-toggle{display:none}
+  .primary-nav{display:flex;position:static;align-items:center;gap:1.5rem;padding:0;border:0;background:none}
+  .primary-nav ul{display:flex;gap:1.75rem;margin:0}
+  .primary-nav li a{padding:0}
+  .logo img{width:140px}
+  .uk-link-row{display:block;text-align:right;padding-bottom:.5rem}
+  .slide img{height:380px}
+  .slider-btn{display:grid}
+  .hero-copy{padding-top:2.5rem;padding-bottom:2rem}
+  .hero-copy h1{font-size:2rem}
+  .grid--3{grid-template-columns:repeat(3,1fr)}
+  .section{padding:4rem 0}
+  .section--tight{padding:2rem 0}
+  .section-title{font-size:1.75rem}
+  .section-lead{font-size:.875rem}
+  .split{grid-template-columns:1.35fr 1fr;gap:2rem;align-items:start}
+  .banner-inner{grid-template-columns:220px 1fr}
+  .banner-img img{max-width:none}
+  .banner-body{margin:0 0 0 -1rem;padding:2rem 2rem 2rem 2.5rem}
+  .news{grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+  .footer-grid{grid-template-columns:1fr auto;align-items:start}
+  .page-hero h1{font-size:2.25rem}
+}
+@media (min-width:1024px){
+  .slide img{height:460px}
+  .hero-copy h1{font-size:2.25rem}
+  .rank-figure{font-size:1.5rem}
+  .card--cream .card-title{font-size:1.125rem}
+}
+@media (min-width:1280px){
+  .slide img{height:540px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
